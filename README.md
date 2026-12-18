@@ -256,8 +256,8 @@ MIT. See [LICENSE](LICENSE).
 
 ---
 
-**Hans Kanban 作者** 林思翰 Hans Lin，AI 導演與開發者，AITerms.tw 開發者，Taiwan.md 主要貢獻者。[完整經歷](https://www.techhanlin.tw/about/)
+**Hans Kanban 作者** 林思翰 Hans Lin，AI 導演與開發者，AITerms.tw 開發者，Taiwan.md 貢獻者。[完整經歷](https://www.techhanlin.tw/about/)
 
 教學文章：[把筆記變好閱讀的 Obsidian 看板預覽](https://www.techhanlin.tw/obsidian-kanban-plugin-hans-kanban/)
 
-**Hans Kanban author** Hans Lin (林思翰), AI director and developer, creator of AITerms.tw and key contributor to Taiwan.md. [About](https://www.techhanlin.tw/about-en/)
+**Hans Kanban author** Hans Lin (林思翰), AI director and developer, creator of AITerms.tw and contributor to Taiwan.md. [About](https://www.techhanlin.tw/about-en/)
